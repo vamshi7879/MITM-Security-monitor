@@ -1,0 +1,26 @@
+{
+  "df71138980f5ba67a48fbe120fdf81eb04d95a9e505cf7eac8400222302d0eb4": {
+    "role": "client",
+    "subscription": {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/dbuVDGr1_Yk:APA91bFPpkpry7qUHPNQOhrVHBwlHpomK3VHLQgEo4Eu8lT8wqrAO-8LmLn_Z2JwQdwSsrRyB_xaKQBI3Ac2RKcD8aWZc5X3x2OYlC7M6StcLJCfUc08scPU1sosYAKiPQqlvMcjUUqz",
+      "expirationTime": null,
+      "keys": {
+        "p256dh": "BPD7GPxuvjoRDmcpI03EKnsw-7Ls5iLRRc6qIYI2bBQ6rZVUPyCK_CDP31kwIi2EPu3L3llPkiHB9RA7YNpZBw8",
+        "auth": "-Rj_N22xvh-o_tMGVDwDNg"
+      }
+    },
+    "updated": "2026-11-29T11:50:05.401716+00:00"
+  },
+  "08d82574323efbc2b5f2495889941e8b901672ed7cbbf345f9e88952d19566ed": {
+    "role": "admin",
+    "subscription": {
+      "endpoint": "https://updates.push.services.mozilla.com/wpush/v2/gAAAAABrDBF9PySBe-FohfZ_UJBdnwROTp4R02WYUKsgL8AvikPZB5h_xsY6HBQWjPlRKeDRwp1_0uxARBI1S_lLMgWVsVNybxSrjtI6iB9r8L4X_ZNJbE96-E5AsQS0s0nF4kLTSPCNMCPUHn1BLEc37mGLlXNEu22q0iqHYKNd5-iW5GJELFU",
+      "expirationTime": null,
+      "keys": {
+        "auth": "9Xe2FER_XQD2Wea6GMiOZg",
+        "p256dh": "BOnW6Uvuupmxwmkpml1dytGCsZiXUy7o4SIFDSl4zBeZ2FYkT1gWZS059MHr0SRF0q3Pw_wnJ7nia6TknZ-reVU"
+      }
+    },
+    "updated": "2026-11-29T11:50:21.634702+00:00"
+  }
+}
